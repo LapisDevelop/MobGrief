@@ -1,0 +1,11 @@
+name: LapisMobGrief
+description: "Configure whether specific mobs, like creepers and endermen, can interact with the world"
+prefix: LapisMobGrief
+version: '${version}'
+
+main: com.lapisdev.mobgrief.LapisMobGrief
+api-version: '1.21.11'
+load: POSTWORLD
+
+authors: [ "Lapis Development <info@lapisdev.com>" ]
+website: https://lapisdev.com
