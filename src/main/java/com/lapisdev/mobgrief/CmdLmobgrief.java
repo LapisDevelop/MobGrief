@@ -11,6 +11,7 @@ import static com.lapisdev.mobgrief.LapisMobGrief.plugin;
 public class CmdLmobgrief {
     public static void register(Commands commands) {
         commands.register(Commands.literal("lmobgrief")
+                        .requires(source -> source.getSender().hasPermission("lapismobgrief.command.lmobgrief"))
                         .executes(CmdLmobgrief::showMobgriefGui)
                 .then(Commands.literal("reload").executes(ctx -> {
                     Config.load(plugin());

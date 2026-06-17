@@ -9,3 +9,8 @@ load: POSTWORLD
 
 authors: [ "Lapis Development <info@lapisdev.com>" ]
 website: https://lapisdev.com
+
+permissions:
+  lapismobgrief.command.lmobgrief:
+    description: Configure the plugin in a GUI, to enable/disable different mob griefing features
+    default: op
