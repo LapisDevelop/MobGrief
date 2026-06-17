@@ -1,18 +1,9 @@
 package com.lapisdev.mobgrief;
 
-import com.lapisdev.craftgui.button.MenuButton;
-import com.lapisdev.craftgui.button.MenuItem;
-import com.lapisdev.craftgui.config.ConfigOption;
-import com.lapisdev.craftgui.config.ConfigOptions;
-import com.lapisdev.craftgui.menu.ImmutableMenu;
 import com.lapisdev.craftgui.menu.ToggleMenu;
 import com.mojang.brigadier.context.CommandContext;
 import io.papermc.paper.command.brigadier.CommandSourceStack;
 import io.papermc.paper.command.brigadier.Commands;
-import net.kyori.adventure.text.Component;
-import net.kyori.adventure.text.format.NamedTextColor;
-import net.kyori.adventure.text.format.TextColor;
-import org.bukkit.Material;
 import org.bukkit.entity.Player;
 
 import static com.lapisdev.mobgrief.LapisMobGrief.plugin;

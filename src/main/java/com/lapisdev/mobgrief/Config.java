@@ -11,7 +11,7 @@ import java.io.File;
 import java.io.IOException;
 
 public class Config {
-    public static ConfigOptions options = new ConfigOptions("LapisMobGrief");
+    public static final ConfigOptions options = new ConfigOptions("LapisMobGrief");
 
     public static void load(LapisMobGrief plugin) {
         plugin.saveDefaultConfig();
