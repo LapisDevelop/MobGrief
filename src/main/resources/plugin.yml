@@ -4,7 +4,7 @@ prefix: LapisMobGrief
 version: '${version}'
 
 main: com.lapisdev.mobgrief.LapisMobGrief
-api-version: '1.21.11'
+api-version: '26.1.2'
 load: POSTWORLD
 
 authors: [ "Lapis Development <info@lapisdev.com>" ]
