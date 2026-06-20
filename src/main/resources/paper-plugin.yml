@@ -11,6 +11,6 @@ authors: [ "Lapis Development <info@lapisdev.com>" ]
 website: https://lapisdev.com
 
 permissions:
-  lapismobgrief.command.lmobgrief:
+  lapis.mobgrief.mobgrief:
     description: Configure the plugin in a GUI, to enable/disable different mob griefing features
     default: op
