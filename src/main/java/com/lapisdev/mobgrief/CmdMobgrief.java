@@ -8,11 +8,11 @@ import org.bukkit.entity.Player;
 
 import static com.lapisdev.mobgrief.LapisMobGrief.plugin;
 
-public class CmdLmobgrief {
+public class CmdMobgrief {
     public static void register(Commands commands) {
-        commands.register(Commands.literal("lmobgrief")
-                        .requires(source -> source.getSender().hasPermission("lapismobgrief.command.lmobgrief"))
-                        .executes(CmdLmobgrief::showMobgriefGui)
+        commands.register(Commands.literal("mobgrief")
+                        .requires(source -> source.getSender().hasPermission("lapismobgrief.command.mobgrief"))
+                        .executes(CmdMobgrief::showMobgriefGui)
                 .then(Commands.literal("reload").executes(ctx -> {
                     Config.load(plugin());
                     ctx.getSource().getSender().sendMessage("Reloaded LapisMobGrief configuration");

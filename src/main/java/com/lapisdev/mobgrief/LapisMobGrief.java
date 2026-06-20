@@ -15,7 +15,7 @@ public final class LapisMobGrief extends JavaPlugin {
         handle(new EntityChangeBlockListener());
 
         getLifecycleManager().registerEventHandler(LifecycleEvents.COMMANDS, registry -> {
-            CmdLmobgrief.register(registry.registrar());
+            CmdMobgrief.register(registry.registrar());
         });
 
         new CraftGui(this);
