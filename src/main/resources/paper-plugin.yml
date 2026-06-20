@@ -1,5 +1,5 @@
 name: LapisMobGrief
-description: "Configure whether specific mobs, like creepers and endermen, can interact with the world"
+description: '${description}'
 prefix: LapisMobGrief
 version: '${version}'
 
